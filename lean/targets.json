@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002948-C510-ResolutionOfSingularitiesInPositiveCharacteristic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "400c6f29f5a05b6f2148361dbf160094c17e4fefa377223e5b52f754aee6ea94",
+      "source": {
+        "revision": "c23b0598e24312266da239bc822b6e08534bd98a",
+        "path": "README.md",
+        "sha256": "682875ac42e7b98b476f81575fa888cf6fe280331e330cad1d99270155949f83",
+        "authors": [
+          "Herwig Hauser"
+        ],
+        "locator": "Hauser, Bulletin of the American Mathematical Society 47 (2010), Section A, p. 3, paragraph beginning “Resolution is well established”, and Section B, p. 6, paragraph beginning “In contrast, a nonembedded resolution”. The fixed Formal Conjectures declaration gives the perfect-field formulation for separated integral schemes of finite type.",
+        "prior_credit": "Hauser surveys the classical problem and defines nonembedded resolution. Cossart and Piltant proved the low-dimensional case in their 2019 Theorem 1.1, whose regular source is smooth over a perfect base field in the finite-type setting. The Formal Conjectures authors supply the precise perfect-field Lean formulation and its imperfect-field obstruction.\n豪泽尔综述了这一经典问题，并给出非嵌入消解的定义。科萨尔与皮尔唐在 2019 年论文的定理 1.1 中证明了低维情形。在完美域上的有限型情形中，该定理给出的正则源概形是光滑的。Formal Conjectures 的作者给出了完美域上的精确 Lean 表述及非完美域上的障碍。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $k$ be a perfect field of characteristic $p>0$, with $p$ prime. Let $s_X\\colon X\\to\\operatorname{Spec} k$ be the structure morphism of an integral scheme $X$ that is separated and of finite type over $k$.\n\nMust there exist an integral scheme $Y$ and a proper birational morphism $f\\colon Y\\to X$ such that $s_X\\circ f\\colon Y\\to\\operatorname{Spec} k$ is smooth?",
+          "title": "Resolution of Singularities in Positive Characteristic",
+          "value": "A smooth proper birational model lets geometers use the tools of smooth geometry while retaining the original function field and a morphism back to the singular scheme. The closed proposition records exactly which base fields and morphisms are involved."
+        },
+        "zh": {
+          "statement": "设 $k$ 是特征为 $p>0$ 的完美域，其中 $p$ 为素数。设 $s_X\\colon X\\to\\operatorname{Spec} k$ 是整概形 $X$ 的结构态射，该概形在 $k$ 上分离且为有限型。\n\n是否一定存在整概形 $Y$ 和适当双有理态射 $f\\colon Y\\to X$，使得复合态射 $s_X\\circ f\\colon Y\\to\\operatorname{Spec} k$ 光滑？",
+          "title": "正特征奇点消解",
+          "value": "光滑模型与原概形之间的适当双有理态射保留了原函数域，并给出回到奇异概形的态射，使研究者可以运用光滑几何的工具。闭合命题明确了底域与消解态射的条件。"
+        }
+      }
+    }
+  }
 }
